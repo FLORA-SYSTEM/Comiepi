@@ -4,77 +4,118 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#780009">
-<meta name="description" content="Conheça e baixe o aplicativo oficial da COMIEP.">
-<title>Aplicativo COMIEP | Baixe agora</title>
+<meta name="description" content="Baixe o aplicativo oficial da COMIEP para Android: Bíblia, Harpa Cristã, eventos, documentos e credencial ministerial.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aplicativo oficial da COMIEP">
+<meta property="og:description" content="Bíblia, Harpa Cristã, eventos, documentos e credencial no seu celular.">
+<title>Aplicativo COMIEP para Android | Baixar</title>
+<link rel="icon" href="logo-comiep.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--red:#780009;--red2:#a30d18;--gold:#e4b94e;--cream:#fff8e9;--ink:#2c1717}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fffdf8}
-header{background:linear-gradient(115deg,#650008,#9c0712 65%,#4e0005);color:white;border-bottom:4px solid var(--gold)}
-.wrap{width:min(1120px,92%);margin:auto}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:13px;font-weight:800;letter-spacing:.4px}
-.brand img{width:52px;height:52px;object-fit:contain;border-radius:12px}
-.brand small{display:block;font-weight:500;opacity:.85;font-size:11px;letter-spacing:0}
-.nav a{color:#fff;text-decoration:none;font-size:14px;margin-left:22px}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:65px 0 75px}
-.eyebrow{color:#f5d77e;text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:2px}
-h1{font-size:clamp(38px,5vw,60px);line-height:1.04;margin:15px 0;color:#fff}
-.hero p{font-size:17px;line-height:1.7;color:#f8e9dc;max-width:550px}
-.cta{display:inline-flex;align-items:center;gap:11px;margin-top:18px;padding:15px 24px;border-radius:12px;background:linear-gradient(135deg,#ffe49a,#dcae3e);color:#4e0908;text-decoration:none;font-weight:850;box-shadow:0 8px 24px #30000655}
-.note{font-size:12px!important;color:#f2d9c9!important;margin-top:12px}
-.preview{background:#fff8e9;padding:12px;border:1px solid #e9c66c;border-radius:24px;box-shadow:0 25px 65px #27000666;transform:rotate(1deg)}
-.preview img{display:block;width:100%;height:auto;border-radius:14px}
-section{padding:65px 0}
-h2{text-align:center;font-size:32px;color:var(--red);margin:0 0 12px}
-.sub{text-align:center;color:#715c50;margin:0 auto 36px;max-width:650px;line-height:1.6}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feature{background:white;border:1px solid #f0e4d1;border-radius:18px;padding:24px;box-shadow:0 8px 25px #5b260b0c}
-.ico{width:44px;height:44px;border-radius:13px;background:#fff0cf;color:var(--red);display:grid;place-items:center;font-size:22px}
-.feature h3{color:var(--red);margin:16px 0 8px}.feature p{color:#6e5b50;line-height:1.6;margin:0;font-size:14px}
-.download{background:linear-gradient(120deg,#700008,#a00b16);color:#fff;text-align:center;border-top:4px solid var(--gold);border-bottom:4px solid var(--gold)}
-.download h2{color:#fff}.download p{color:#f5dfd1;line-height:1.7}
-footer{padding:25px 0;background:#3d0005;color:#f8e8d2;text-align:center;font-size:12px}
-@media(max-width:760px){.nav{height:auto;padding:14px 0}.nav nav{display:none}.hero{grid-template-columns:1fr;padding:42px 0 55px;gap:28px}.preview{max-width:460px;margin:auto}.features{grid-template-columns:1fr}section{padding:48px 0}}
+:root{color-scheme:light;--red:#780009;--deep:#43000a;--gold:#e4b94e;--paper:#fffcf5;--ink:#2c1717;--muted:#6b564d;--line:#eadcc3;--title:#780009}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#1c0f10;--ink:#f6eadc;--muted:#cdb8aa;--line:#4a2a2a;--title:#f0cd73}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,36px);color:var(--title);margin:0 0 12px}
+h3{font-size:20px;margin:0 0 4px;color:var(--title)}
+img{max-width:100%;height:auto}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,90%);margin:auto}
+.top{background:radial-gradient(ellipse at 75% 30%,#a30d18,var(--red) 45%,var(--deep));color:#fff;border-bottom:4px solid var(--gold)}
+.nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;line-height:1.2}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand small{display:block;font-weight:400;font-size:13px;opacity:.85}
+nav{display:flex;gap:22px}
+nav a{color:#fff;text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:56px 0 68px}
+h1{font-size:clamp(40px,6vw,64px);margin:0 0 18px}
+.hero p{max-width:30em;color:#f8e9dc;margin:0 0 26px;font-size:19px}
+.cta{display:inline-block;padding:15px 28px;border-radius:10px;background:var(--gold);color:#3d0507;text-decoration:none;font-weight:700;font-size:18px}
+.cta:hover{background:#f6d477}
+.hero .note{font-size:14px;margin:12px 0 0}
+.preview{margin:0;border:2px solid var(--gold);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px #1a000288}
+.preview img{display:block;width:100%}
+section{padding:64px 0}
+.intro{color:var(--muted);margin:0 0 32px;max-width:34em}
+.features{display:grid;grid-template-columns:repeat(2,1fr);column-gap:48px;margin:0;padding:0;list-style:none}
+.features li{padding:22px 0;border-top:1px solid var(--line)}
+.features p{margin:0;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0;margin:32px 0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--gold);padding-top:14px}
+.steps li::before{content:counter(s);display:block;font:700 34px "Source Serif 4",Georgia,serif;color:var(--title)}
+details{border-block:1px solid var(--line);padding:14px 0;max-width:46em}
+details+details{border-top:0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+.download{background:var(--red);color:#fff;text-align:center;border-top:4px solid var(--gold)}
+.download h2{color:#fff}
+footer{padding:28px 0;background:var(--deep);color:#f8e8d2;text-align:center;font-size:14px}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr;gap:36px;padding:32px 0 48px}
+.preview{max-width:440px;width:100%;margin:auto}
+.features,.steps{grid-template-columns:1fr}
+.hero .cta,.download .cta{display:block;text-align:center}
+section{padding:48px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header>
- <div class="wrap nav">
-  <div class="brand"><img src="logo-comiep.png" alt="logo_comiep.png"><span>COMIEP<small>Convenção de Ministros e Igrejas Evangélicas do Pará</small></span></div>
-  <nav><a href="#recursos">Recursos</a><a href="#aplicativo">O aplicativo</a><a href="#baixar">Download</a></nav>
- </div>
- <div class="wrap hero" id="aplicativo">
-  <div>
-   <div class="eyebrow">Aplicativo oficial</div>
-   <h1>A COMIEP mais perto de você.</h1>
-   <p>Tenha em seu celular acesso rápido aos recursos da Convenção: Bíblia, Harpa Cristã, eventos, documentos e sua credencial ministerial.</p>
-   <a class="cta" href="comiep.apk" download>⬇&nbsp; Baixar aplicativo APK</a>
-   <p class="note"></p>
+<header class="top">
+  <div class="wrap nav">
+    <div class="brand"><img src="logo-comiep.png" alt="" width="52" height="52"><span>COMIEP<small>Convenção de Ministros e Igrejas Evangélicas do Pará</small></span></div>
+    <nav aria-label="Principal"><a href="#recursos">Recursos</a><a href="#instalar">Como instalar</a><a href="#baixar">Baixar</a></nav>
   </div>
-  <div class="preview"><img src="comiep-preview.png" alt="Prévia das telas do aplicativo COMIEP, com dados pessoais da credencial ocultados"></div>
- </div>
+  <div class="wrap hero">
+    <div>
+      <h1>A COMIEP mais perto de você.</h1>
+      <p>Bíblia, Harpa Cristã, eventos, documentos e sua credencial ministerial em um só aplicativo.</p>
+      <a class="cta" href="comiep.apk" download>Baixar para Android</a>
+      <p class="note">Aplicativo oficial em formato APK. Não funciona em iPhone.</p>
+    </div>
+    <figure class="preview"><img src="comiep-preview.png" alt="Telas do aplicativo COMIEP, com os dados pessoais da credencial ocultados"></figure>
+  </div>
 </header>
+<main>
 <section id="recursos">
- <div class="wrap">
-  <h2>Tudo em um só lugar</h2>
-  <p class="sub">Conheça algumas das funcionalidades disponíveis no aplicativo COMIEP.</p>
-  <div class="features">
-   <article class="feature"><div class="ico">✝</div><h3>Bíblia</h3><p>Consulte a Palavra de Deus e navegue pelos livros e capítulos.</p></article>
-   <article class="feature"><div class="ico">♫</div><h3>Harpa Cristã</h3><p>Encontre hinos por número ou título de forma prática.</p></article>
-   <article class="feature"><div class="ico">▣</div><h3>Credencial</h3><p>Visualize sua credencial ministerial diretamente no aplicativo.</p></article>
-   <article class="feature"><div class="ico">▦</div><h3>Eventos</h3><p>Acompanhe a agenda e os encontros da Convenção.</p></article>
-   <article class="feature"><div class="ico">▤</div><h3>Documentos</h3><p>Acesse materiais e comunicados institucionais.</p></article>
-   <article class="feature"><div class="ico">✉</div><h3>Contato</h3><p>Encontre os canais de comunicação da COMIEP.</p></article>
+  <div class="wrap">
+    <h2>O que você encontra no aplicativo</h2>
+    <p class="intro">Para a vida devocional e para o dia a dia do ministério.</p>
+    <ul class="features">
+      <li><h3>Bíblia</h3><p>Navegue pelos livros e capítulos da Palavra de Deus.</p></li>
+      <li><h3>Harpa Cristã</h3><p>Encontre hinos pelo número ou pelo título.</p></li>
+      <li><h3>Credencial</h3><p>Visualize sua credencial ministerial no celular.</p></li>
+      <li><h3>Eventos</h3><p>Acompanhe a agenda e os encontros da Convenção.</p></li>
+      <li><h3>Documentos</h3><p>Acesse materiais e comunicados institucionais.</p></li>
+      <li><h3>Contato</h3><p>Fale com a COMIEP pelos canais oficiais.</p></li>
+    </ul>
   </div>
- </div>
+</section>
+<section id="instalar">
+  <div class="wrap">
+    <h2>Como instalar</h2>
+    <ol class="steps">
+      <li><h3>Baixe o arquivo</h3>Abra esta página no celular Android e toque em “Baixar para Android”.</li>
+      <li><h3>Autorize a instalação</h3>Abra o arquivo. Se o Android pedir, permita a instalação para o navegador que você usou.</li>
+      <li><h3>Instale e abra</h3>Toque em “Instalar”. Depois, você pode desativar a permissão do passo anterior.</li>
+    </ol>
+    <details><summary>O Android mostrou um aviso. É normal?</summary><p>O sistema costuma avisar sobre aplicativos instalados fora da Play Store. Baixe o APK somente por esta página oficial.</p></details>
+    <details><summary>Funciona em iPhone?</summary><p>Não. O arquivo APK é exclusivo para Android.</p></details>
+  </div>
 </section>
 <section class="download" id="baixar">
- <div class="wrap">
-  <h2>Leve a COMIEP com você</h2>
-  <p>Baixe o aplicativo para Android e tenha os recursos da Convenção sempre à mão.</p>
-  <a class="cta" href="comiep.apk" download>⬇&nbsp; Baixar APK</a>
- </div>
+  <div class="wrap">
+    <h2>Leve a COMIEP com você</h2>
+    <p>Tenha os recursos da Convenção sempre à mão.</p>
+    <a class="cta" href="comiep.apk" download>Baixar para Android</a>
+  </div>
 </section>
-<footer><div class="wrap">COMIEP — Convenção de Ministros e Igrejas Evangélicas do Pará<br>Unidos pelo Evangelho, para a glória de Deus.</div></footer>
+</main>
+<footer><div class="wrap">COMIEP, Convenção de Ministros e Igrejas Evangélicas do Pará<br>Unidos pelo Evangelho, para a glória de Deus.</div></footer>
 </body>
 </html>
